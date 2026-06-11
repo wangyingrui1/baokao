@@ -1,0 +1,6 @@
+*.xls
+*.xlsx
+.git/
+.gemini/
+C:/Users/Administrator/.gemini/
+C:/Users/Administrator/AppData/
